@@ -1,0 +1,19 @@
+# datasets & training run artifacts (large)
+data/
+runs/
+*.zip
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# os
+.DS_Store
+Thumbs.db
+
+# keep the trained model (small ~6MB) tracked — do NOT ignore models/

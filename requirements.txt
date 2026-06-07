@@ -1,0 +1,6 @@
+ultralytics
+opencv-python-headless
+gradio>=5.0
+pillow
+numpy
+audioop-lts; python_version >= "3.13"
